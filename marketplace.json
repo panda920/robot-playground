@@ -1,0 +1,18 @@
+{
+  "name": "robot-lab",
+  "plugins": [
+    {
+      "name": "robot-playground",
+      "source": {
+        "source": "url",
+        "type": "zip",
+        "url": "https://panda920.github.io/robot-playground/0.7.1/plugin.zip",
+        "sha256": "545e5e1dac9b1e5d7d3d70feaac897fa0ebfbd50bd6d2fbe37fb1e2ac482b327",
+        "path": "robot-playground"
+      },
+      "version": "0.7.1",
+      "description": "让模型看着相机画面操作双臂机器人，在本地 3D 仿真里完成 20 个桌面任务。",
+      "icon": "https://panda920.github.io/robot-playground/icon.png"
+    }
+  ]
+}
